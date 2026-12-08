@@ -72,7 +72,7 @@ LM_STUDIO_URL = "http://localhost:1234/v1/chat/completions"
 LM_STUDIO_MODEL = "qwen2.5-7b"
 REQUEST_TIMEOUT = 180
 
-SEARCH_PAGES = 20        # only look at tables within the first N pages
+SEARCH_PAGES = 15        # only look at tables within the first N pages
 MIN_ENTRIES = 3          # if fewer usable entries than this are found, bail rather than trust garbage
 
 # How many PDFs to process concurrently. Each file's Docling conversion is
